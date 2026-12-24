@@ -1,28 +1,38 @@
-# module3
-This project is a solution to the Module 3 Assignment of the Coursera HTML, CSS, and Javascript for Web Developers course by Johns Hopkins University. The goal is to create a responsive webpage using HTML, CSS, and the Bootstrap 3 framework.
+# Module 3: Responsive Menu Page with Bootstrap
 
-The page displays a navigation bar that adjusts for mobile devices, a centered heading, and a content section that simulates a menu layout for a fictional company called Food, LLC.
+This project is my solution to the **Module 3 Assignment** of the *HTML, CSS, and JavaScript for Web Developers* course by Johns Hopkins University on Coursera. It is a responsive webpage for a fictional company, **Food, LLC**, built with HTML, CSS and Bootstrap 3.
 
-📚 Theory / Concepts Covered
-✅ HTML Structure
-The basic structure of a webpage is created using semantic HTML elements like <nav>, <div>, and <p>.
+## ✨ Features
 
-The index.html file serves as the entry point of the website.
+- **Responsive navigation bar** that collapses into a hamburger menu on small screens.
+- **Centered page heading** for a clear visual hierarchy.
+- **Menu-style content section** that adapts to desktop and mobile screens.
 
-✅ Responsive Design
-Bootstrap’s grid system and responsive classes (col-xs-12, visible-xs) are used to ensure the site works well on both desktop and mobile devices.
+## 📚 Concepts Applied
 
-A hamburger menu is implemented for small screens to show navigation links in a dropdown format.
+- **HTML structure:** Page layout using elements such as `<nav>`, `<div>` and `<p>`, with `index.html` as the entry point.
+- **Responsive design:** Bootstrap's grid system and responsive utility classes, such as `col-xs-12` and `visible-xs`.
+- **Bootstrap components:** Prebuilt styles and the collapsible navbar.
+- **Custom CSS:** A separate `style.css` file for background color, text styling and layout adjustments.
+- **Best practices:** Custom styles kept in a dedicated `css/` folder and linked externally for maintainability.
 
-✅ Bootstrap Framework
-Bootstrap 3.3.7 is used to quickly style and structure the page with minimal custom CSS.
+## 🛠️ Technologies Used
 
-It includes pre-defined styles and JavaScript components like the collapsible navbar for mobile devices.
+- HTML5
+- CSS3
+- Bootstrap 3.3.7
 
-✅ Custom CSS
-A separate style.css file is used for project-specific styles such as background color, text styling, and layout adjustments.
+## 📁 Project Structure
 
-✅ Web Development Best Practices
-Organized folder structure: index.html and all custom styles inside a css/ directory.
+```
+module3/
+├── index.html
+└── css/
+    └── style.css
+```
 
-External linking of CSS and Bootstrap for clean and maintainable code.
+## 🚀 Getting Started
+
+1. Clone or download this repository.
+2. Open `index.html` in a web browser.
+3. Resize the browser window to see the responsive layout and hamburger menu.
